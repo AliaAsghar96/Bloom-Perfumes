@@ -136,9 +136,9 @@ The current checkout system supports Cash on Delivery (COD).
 
 **Purpose:** Academic Learning Project
 
-**Developed by:** Your Name
+**Developed by:** Alia Asghar
 
-**Submitted to:** Your Teacher
+**Submitted to:** Mam Nabiha Komal
 
 ---
 
