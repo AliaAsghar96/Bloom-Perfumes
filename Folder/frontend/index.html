@@ -647,7 +647,7 @@ async function loadProducts() {
   const container = document.getElementById("products-container");
 
   try {
-    const response = await fetch("http://localhost:3000/api/products");
+  const response = await fetch("/api/products");
 
     console.log("Response Status:", response.status);
     console.log("Response Type:", response.headers.get("content-type"));
@@ -883,7 +883,7 @@ document.getElementById("checkout-form").addEventListener("submit", async functi
   submitButton.textContent = "Placing Order...";
 
   try {
-    const response = await fetch("http://localhost:3000/api/orders", {
+    const response = await fetch("/api/orders", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -933,7 +933,7 @@ async function subscribeNewsletter(event) {
   button.textContent = "Subscribing...";
 
   try {
-    const response = await fetch("http://localhost:3000/api/newsletter", {
+    const response = await fetch("/api/newsletter", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
