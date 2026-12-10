@@ -127,13 +127,6 @@ Email notifications are implemented using Nodemailer and Gmail SMTP.
 
 The current checkout system supports Cash on Delivery (COD).
 
-## 🚀 Future Improvements
-
-- Public website deployment
-- Admin dashboard
-- Customer order tracking
-- Newsletter subscription improvements
-- Online payment integration
 
 ## 👩‍💻 Project Information
 
