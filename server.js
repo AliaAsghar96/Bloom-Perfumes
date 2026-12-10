@@ -12,7 +12,7 @@ const orderRoutes = require("./routes/orderRoutes");
 const newsletterRoutes = require("./routes/newsletterRoutes");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // Middleware
 app.use(cors());
