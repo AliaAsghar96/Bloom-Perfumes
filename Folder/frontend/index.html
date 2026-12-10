@@ -1,0 +1,967 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bloom Perfumes | Luxury Fragrances</title>
+  <meta name="description" content="Discover your signature fragrance with Bloom Perfumes. Explore elegant perfumes, beautiful scents and timeless luxury.">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR + HERO -->
+  <div class="main-container" id="home">
+    
+    <div class="container">
+
+      <header>
+        <nav class="navbar">
+
+          <a href="#home" class="brand">
+            <span class="brand-icon">✿</span>
+            <span class="brand-name">Bloom Perfumes</span>
+          </a>
+
+         <ul class="navlist" id="navlist">
+  <li><a href="#home" class="navlinks active" data-filter="all">Home</a></li>
+  <li><a href="#perfumes" class="navlinks" data-filter="all">Perfumes</a></li>
+ <li>
+  <a href="#perfumes" class="navlinks" data-filter="male">Male</a>
+</li>
+<li>
+  <a href="#perfumes" class="navlinks" data-filter="female">Female</a>
+</li>
+  <li><a href="#services" class="navlinks">Our Services</a></li>
+  <li><a href="#gallery" class="navlinks">Gallery</a></li>
+  <li><a href="#contact" class="navlinks">Contact</a></li>
+</ul>
+
+          <button class="cart-icon" type="button" onclick="toggleCart()" aria-label="Open shopping cart">
+            🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+          </button>
+
+          <button class="hamburger" id="hamburger" type="button"
+            aria-label="Open navigation menu" aria-expanded="false">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+          </button>
+
+        </nav>
+      </header>
+
+      <!-- HERO SECTION -->
+      <section class="hero-section">
+        <div class="hero-content">
+          <div class="left-container">
+            <p class="eyebrow">THE ART OF LUXURY FRAGRANCE</p>
+            <h1>THE PURE FRAGRANCE OF TIMELESS CHARM</h1>
+            <p class="hero-description">
+              Discover beautiful fragrances that express your personality
+              and leave a lasting impression.
+            </p>
+            <a href="#perfumes" class="primary-btn">Explore Collection</a>
+          </div>
+
+          <div class="middle-container">
+            <img src="images/perfume7.png.png" alt="Bloom luxury perfume">
+          </div>
+
+          <div class="right-container">
+            <p class="para">
+              "From soft floral notes to deep, lasting impressions,
+              find the signature fragrance that speaks your unique story."
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- OFFER SLIDER -->
+  <div class="scroll-container">
+    <div class="scroll">
+      <h2>30% OFF</h2>
+      <span class="break"></span>
+      <h2>ORDER NOW</h2>
+      <span class="break"></span>
+      <h2>30% OFF</h2>
+      <span class="break"></span>
+      <h2>ORDER NOW</h2>
+      <span class="break"></span>
+      <h2>30% OFF</h2>
+      <span class="break"></span>
+      <h2>ORDER NOW</h2>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- OUR STORY -->
+    <section class="section story-section">
+      <div class="container row">
+
+        <div class="product-container">
+          <img src="images/p5.png" alt="Bloom signature perfume collection">
+        </div>
+
+        <div class="content">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>Our Signature Blend</h2>
+
+          <p class="para">
+            Every signature creation at Bloom begins as a delicate harmony
+            of rare botanicals, hand-selected floral extracts, and rich,
+            grounding notes. We believe that a truly exceptional fragrance
+            is never just mixed — it is carefully composed to tell a story
+            on your skin. By blending the soft, romantic whispers of fresh
+            blooms with deep, lasting warmth, our fragrances capture
+            individuality and grace.
+          </p>
+
+          <a href="#perfumes" class="primary-btn">Discover More</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRICE FILTER + PRODUCTS -->
+    <section class="section products-section" id="perfumes">
+      <div class="container column">
+
+        <p class="eyebrow">FIND YOUR SIGNATURE SCENT</p>
+        <h2>Our Best Selling Products</h2>
+        <p class="section-description">
+          Explore our collection and find the fragrance that suits you.
+        </p>
+
+        <div class="range-filter">
+          <p class="range-title">Shop By Price Range:</p>
+
+          <button class="range-btn active" data-range="all" onclick="filterRange('all', this)">
+            All Ranges
+          </button>
+
+          <button class="range-btn" data-range="budget" onclick="filterRange('budget', this)">
+            RS 1500 - 2500
+          </button>
+
+          <button class="range-btn" data-range="mid" onclick="filterRange('mid', this)">
+            RS 2500 - 4000
+          </button>
+
+          <button class="range-btn" data-range="premium" onclick="filterRange('premium', this)">
+            RS 4000 - 6000
+          </button>
+
+          <button class="range-btn" data-range="luxury" onclick="filterRange('luxury', this)">
+            RS 6000+
+          </button>
+        </div>
+
+        <p class="range-result" id="range-result" aria-live="polite">
+          Showing all perfumes
+        </p>
+
+       
+  
+
+  <div class="grid-card-container" id="products-container">
+
+  <!-- OLD 6 PERFUMES -->
+
+  <article class="card" data-price="5550">
+    <div class="card-product">
+      <img src="images/p6.png" alt="Miss Dior Perfume">
+    </div>
+    <div class="card-info">
+      <h3>Miss Dior Perfume</h3>
+      <p class="price">RS 5550</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <article class="card" data-price="2699">
+    <div class="card-product">
+      <img src="images/p7.png" alt="24K Millionaire Perfume">
+    </div>
+    <div class="card-info">
+      <h3>24K Millionaire Perfume</h3>
+      <p class="price">RS 2699</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <article class="card" data-price="2500">
+    <div class="card-product">
+      <img src="images/p13.png" alt="Gardenia Love Perfume">
+    </div>
+    <div class="card-info">
+      <h3>Gardenia Love Perfume</h3>
+      <p class="price">RS 2500</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <article class="card" data-price="2000">
+    <div class="card-product">
+      <img src="images/p8.png" alt="Gardenia Vibes Perfume">
+    </div>
+    <div class="card-info">
+      <h3>Gardenia Vibes Perfume</h3>
+      <p class="price">RS 2000</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <article class="card" data-price="3500">
+    <div class="card-product">
+      <img src="images/p11.png" alt="J Pour Femme Perfume">
+    </div>
+    <div class="card-info">
+      <h3>J. Pour Femme Perfume</h3>
+      <p class="price">RS 3500</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <article class="card" data-price="6850">
+    <div class="card-product">
+      <img src="images/p12.png" alt="Floral Affair Perfume">
+    </div>
+    <div class="card-info">
+      <h3>Floral Affair Perfume</h3>
+      <p class="price">RS 6850</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <!-- 2 NEW MALE PERFUMES -->
+
+  <article class="card new-perfume" data-price="4000" data-gender="male">
+    <div class="card-product">
+      <img src="/images/male-sauvage.png" alt="Dior Sauvage">
+     
+    </div>
+    <div class="card-info">
+      <h3>Dior Sauvage</h3>
+      <p>Fresh and bold fragrance for men.</p>
+      <p class="price">RS 4000</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <article class="card new-perfume" data-price="4000" data-gender="male">
+    <div class="card-product">
+      <img src="images/male-rome.jpg" alt="Rome">
+    </div>
+    <div class="card-info">
+      <h3>Rome</h3>
+      <p>Elegant and refreshing men's fragrance.</p>
+      <p class="price">RS 4000</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <!-- 2 NEW FEMALE PERFUMES -->
+
+  <article class="card new-perfume" data-price="5000" data-gender="female">
+    <div class="card-product">
+      <img src="images/female-charm.jpg" alt="Charm">
+    </div>
+    <div class="card-info">
+      <h3>Charm</h3>
+      <p>Beautiful and charming fragrance.</p>
+      <p class="price">RS 5000</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+  <article class="card new-perfume" data-price="5000" data-gender="female">
+    <div class="card-product">
+      <img src="images/female-queen.jpg" alt="The Queen">
+    </div>
+    <div class="card-info">
+      <h3>The Queen</h3>
+      <p>Elegant fragrance for a queen.</p>
+      <p class="price">RS 5000</p>
+      <button class="primary-btn add-to-cart" type="button">Add to Cart</button>
+    </div>
+  </article>
+
+</div>
+</div>
+</section>
+
+
+  <!-- OUR SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container column">
+
+        <p class="eyebrow">WHY CHOOSE BLOOM</p>
+        <h2>Our Services</h2>
+
+        <div class="services-container">
+
+          <article class="services-card">
+            <div class="service-icon">🚚</div>
+            <h3>Free Shipping</h3>
+            <p class="para">
+              Enjoy fast, reliable, and complimentary delivery on your
+              favorite perfumes nationwide.
+            </p>
+          </article>
+
+          <article class="services-card">
+            <div class="service-icon">🔒</div>
+            <h3>Payment Security</h3>
+            <p class="para">
+              Shop with peace of mind using trusted and secure
+              payment methods.
+            </p>
+          </article>
+
+          <article class="services-card">
+            <div class="service-icon">✿</div>
+            <h3>Quality Fragrances</h3>
+            <p class="para">
+              Discover beautiful, elegant and long-lasting fragrances
+              for every occasion.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- SALE SECTION -->
+    <section class="section sale-section">
+      <div class="container row">
+
+        <div class="sale-product">
+          <img src="images/p14.png" alt="Bloom special perfume offer">
+        </div>
+
+        <div class="sale-content">
+          <p class="sale-heading">SPECIAL DAY SALE</p>
+          <h2 class="sale-txt">Save 30% Off On Our Collection</h2>
+          <p class="para">
+            Make every moment memorable with your favorite fragrance.
+          </p>
+          <a href="#perfumes" class="primary-btn">Shop Now</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container column">
+
+        <p class="eyebrow">A WORLD OF BEAUTIFUL SCENTS</p>
+        <h2>Our Perfume Gallery</h2>
+
+        <div class="gallery-container">
+          <div class="image-gallery"><img src="images/p22.png" alt="Perfume gallery image 1" loading="lazy"></div>
+          <div class="image-gallery"><img src="images/p19.png" alt="Perfume gallery image 2" loading="lazy"></div>
+          <div class="image-gallery"><img src="images/p20.png" alt="Perfume gallery image 3" loading="lazy"></div>
+          <div class="image-gallery"><img src="images/p16.png" alt="Perfume gallery image 4" loading="lazy"></div>
+          <div class="image-gallery"><img src="images/p17.png" alt="Perfume gallery image 5" loading="lazy"></div>
+          <div class="image-gallery"><img src="images/p15.png" alt="Perfume gallery image 6" loading="lazy"></div>
+          <div class="image-gallery"><img src="images/p10.png" alt="Perfume gallery image 7" loading="lazy"></div>
+          <div class="image-gallery"><img src="images/p18.png" alt="Perfume gallery image 8" loading="lazy"></div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-container">
+
+      <div class="footer-box">
+        <h3 class="footer-logo">✿ Bloom Perfumes</h3>
+        <p class="footer-para">
+          Embrace the art of fine scenting, from soft floral notes to
+          deep, lasting impressions. Find the signature fragrance that
+          speaks your unique story.
+        </p>
+
+       
+      </div>
+
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#perfumes">Perfumes</a></li>
+           
+<li>
+  <a href="#perfumes" class="navlinks" data-filter="male">Male</a>
+</li>
+<li>
+  <a href="#perfumes" class="navlinks" data-filter="female">Female</a>
+</li>
+
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-box">
+        <h3>Categories</h3>
+        <ul class="footer-links">
+          <li><a href="#perfumes">Luxury Perfumes</a></li>
+          <li><a href="#perfumes">Best Selling</a></li>
+          <li><a href="#perfumes">Floral Fragrances</a></li>
+          <li><a href="#perfumes">Premium Collection</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-box">
+        <h3>Contact Us</h3>
+        <p class="footer-para">📍 Layyah, Punjab, Pakistan</p>
+        <p class="footer-para">📧 info@bloomperfumes.com</p>
+        <p class="footer-para">📞 +92 300 1234567</p>
+
+        <form class="newsletter-form" onsubmit="return subscribeNewsletter(event)">
+          <input type="email" id="newsletter-email"
+            placeholder="Your Email Address" aria-label="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 Bloom Perfumes. All rights reserved.</p>
+     <p class="footer-payment">
+  💳 Cash on Delivery Available
+</p>
+    </div>
+  </footer>
+
+  <!-- CART OVERLAY -->
+  <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <h2 class="cart-title">
+      Your Cart 🛒
+      <button class="cart-close" type="button" onclick="toggleCart()" aria-label="Close cart">✕</button>
+    </h2>
+
+    <hr>
+
+    <div id="cart-items"></div>
+
+    <h3 id="cart-total">Total: RS 0</h3>
+
+    <button class="checkout-btn" type="button" onclick="checkout()">
+      Proceed to Checkout
+    </button>
+
+<form id="checkout-form" style="display: none;">
+
+  <h3>Customer Information</h3>
+
+  <input type="text" id="customer-name"
+    placeholder="Full Name" required>
+
+  <input type="email" id="customer-email"
+    placeholder="Email Address" required>
+
+  <input type="tel" id="customer-phone"
+    placeholder="Phone Number" required>
+
+  <input type="tel" id="customer-whatsapp"
+    placeholder="WhatsApp Number (Optional)">
+
+  <h3>Delivery Information</h3>
+
+  <input type="text" id="customer-address"
+    placeholder="House / Street Address" required>
+
+  <input type="text" id="customer-city"
+    placeholder="City" required>
+
+  <input type="text" id="customer-area"
+    placeholder="Area / Town" required>
+
+  <h3>Payment Method</h3>
+
+  <p>Cash on Delivery (COD)</p>
+
+  <button type="submit" class="checkout-btn">
+    Place Order
+  </button>
+
+</form>
+
+  </aside>
+
+ 
+<!-- JAVASCRIPT -->
+<script>
+  // MOBILE NAVIGATION
+  const hamburger = document.getElementById("hamburger");
+  const navlist = document.getElementById("navlist");
+
+  hamburger.addEventListener("click", function () {
+    navlist.classList.toggle("show");
+    hamburger.classList.toggle("active");
+
+    const isOpen = navlist.classList.contains("show");
+    hamburger.setAttribute("aria-expanded", isOpen);
+  });
+
+  document.querySelectorAll(".navlinks").forEach(link => {
+    link.addEventListener("click", function () {
+      navlist.classList.remove("show");
+      hamburger.classList.remove("active");
+      hamburger.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // PRICE RANGE FILTER
+  function filterRange(range, button) {
+    const cards = document.querySelectorAll(".card");
+    const buttons = document.querySelectorAll(".range-btn");
+    const result = document.getElementById("range-result");
+
+    buttons.forEach(btn => btn.classList.remove("active"));
+    button.classList.add("active");
+
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const price = Number(card.dataset.price);
+      let show = false;
+
+      if (range === "all") {
+        show = true;
+      } else if (range === "budget") {
+        show = price >= 1500 && price <= 2500;
+      } else if (range === "mid") {
+        show = price > 2500 && price <= 4000;
+      } else if (range === "premium") {
+        show = price > 4000 && price <= 6000;
+      } else if (range === "luxury") {
+        show = price > 6000;
+      }
+
+      card.style.display = show ? "flex" : "none";
+
+      if (show) visibleCount++;
+    });
+
+    result.textContent = range === "all"
+      ? "Showing all perfumes"
+      : visibleCount + " perfume(s) found in this price range";
+  }
+
+  // PRODUCTS
+  let allProducts = [];
+
+  const placeholderImage = "data:image/svg+xml;charset=UTF-8," +
+    encodeURIComponent(`
+    <svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">
+      <rect width="400" height="400" fill="#F7F3EC"/>
+      <text x="200" y="190" text-anchor="middle"
+        font-size="32" fill="#C9A24B">Bloom</text>
+      <text x="200" y="235" text-anchor="middle"
+        font-size="22" fill="#111111">Perfumes</text>
+    </svg>
+  `);
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#039;"
+    })[char]);
+  }
+
+  // RENDER PRODUCTS
+  function renderProducts(products) {
+    const container = document.getElementById("products-container");
+
+    if (!products.length) {
+      container.innerHTML = "<p>No perfumes found.</p>";
+      return;
+    }
+
+    container.innerHTML = products.map(product => {
+      const imageUrl = product.image
+        ? `/images/${encodeURIComponent(product.image)}`
+        : placeholderImage;
+
+      return `
+        <article class="card"
+          data-price="${Number(product.price)}"
+          data-gender="${escapeHtml(product.gender)}"
+          data-id="${escapeHtml(product._id)}">
+
+          <div class="card-product">
+            <img
+              src="${escapeHtml(imageUrl)}"
+              alt="${escapeHtml(product.name)}"
+              onerror="this.onerror=null; this.src='${placeholderImage}'">
+          </div>
+
+          <div class="card-info">
+            <h3>${escapeHtml(product.name)}</h3>
+            <p>${escapeHtml(product.description)}</p>
+            <p class="price">RS ${Number(product.price)}</p>
+            <button
+              class="primary-btn add-to-cart"
+              type="button"
+              ${Number(product.stock) <= 0 ? "disabled" : ""}>
+              ${Number(product.stock) <= 0 ? "Out of Stock" : "Add to Cart"}
+            </button>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+ // LOAD PRODUCTS FROM DATABASE
+async function loadProducts() {
+  const container = document.getElementById("products-container");
+
+  try {
+    const response = await fetch("http://localhost:3000/api/products");
+
+    console.log("Response Status:", response.status);
+    console.log("Response Type:", response.headers.get("content-type"));
+
+    const responseText = await response.text();
+
+    console.log("Server Response:", responseText);
+
+    if (!response.ok) {
+      throw new Error("Products load nahi ho sake.");
+    }
+
+    allProducts = JSON.parse(responseText);
+
+    renderProducts(allProducts);
+
+  } catch (error) {
+    container.innerHTML =
+      "<p>Perfumes load nahi ho sake. Server check karein.</p>";
+
+    console.log("Loading Error:", error);
+  }
+}
+
+loadProducts();
+
+  // MALE AND FEMALE FILTER
+  let currentGenderFilter = "all";
+
+  function filterProductsByGender(gender) {
+    currentGenderFilter = gender;
+
+    document.querySelectorAll("#products-container .card").forEach(card => {
+      if (gender === "all" || card.dataset.gender === gender) {
+        card.style.display = "";
+      } else {
+        card.style.display = "none";
+      }
+    });
+
+    document.querySelectorAll(".navlinks[data-filter]").forEach(link => {
+      link.classList.toggle("active", link.dataset.filter === gender);
+    });
+  }
+
+  document.querySelectorAll(".navlinks[data-filter]").forEach(link => {
+    link.addEventListener("click", function () {
+      filterProductsByGender(this.dataset.filter);
+    });
+  });
+
+  // SHOPPING CART
+  let cart = [];
+
+  function toggleCart() {
+    document.getElementById("cart-drawer").classList.toggle("open");
+    document.getElementById("cart-overlay").classList.toggle("show");
+  }
+
+  function updateCart() {
+    const itemsDiv = document.getElementById("cart-items");
+    let count = 0;
+    let total = 0;
+
+    itemsDiv.innerHTML = "";
+
+    if (cart.length === 0) {
+      itemsDiv.innerHTML = '<p class="empty-cart">Your cart is empty.</p>';
+    }
+
+    cart.forEach((item, index) => {
+      count += item.qty;
+      total += item.price * item.qty;
+
+      const itemElement = document.createElement("div");
+      itemElement.className = "cart-item";
+
+      const image = document.createElement("img");
+      image.src = item.img;
+      image.alt = item.name;
+
+      const info = document.createElement("div");
+      info.className = "cart-item-info";
+
+      const name = document.createElement("strong");
+      name.textContent = item.name;
+
+      const price = document.createElement("p");
+      price.textContent = "RS " + item.price + " × " + item.qty +
+        " = RS " + (item.price * item.qty);
+
+      const quantity = document.createElement("div");
+      quantity.className = "quantity-controls";
+
+      const minus = document.createElement("button");
+      minus.className = "qty-btn";
+      minus.textContent = "−";
+      minus.type = "button";
+      minus.setAttribute("aria-label", "Decrease quantity");
+      minus.addEventListener("click", () => changeQty(index, -1));
+
+      const qtyText = document.createElement("span");
+      qtyText.textContent = item.qty;
+
+      const plus = document.createElement("button");
+      plus.className = "qty-btn";
+      plus.textContent = "+";
+      plus.type = "button";
+      plus.setAttribute("aria-label", "Increase quantity");
+      plus.addEventListener("click", () => changeQty(index, 1));
+
+      const remove = document.createElement("button");
+      remove.className = "remove-btn";
+      remove.textContent = "Remove";
+      remove.type = "button";
+      remove.addEventListener("click", () => removeItem(index));
+
+      quantity.append(minus, qtyText, plus);
+      info.append(name, price, quantity, remove);
+      itemElement.append(image, info);
+      itemsDiv.appendChild(itemElement);
+    });
+
+    document.getElementById("cart-count").textContent = count;
+    document.getElementById("cart-total").textContent = "Total: RS " + total;
+  }
+
+  // ADD PRODUCTS TO CART
+  // Event delegation: database se load hone wale products ke buttons bhi kaam karenge.
+  document.getElementById("products-container").addEventListener("click", function (event) {
+    const button = event.target.closest(".add-to-cart");
+
+    if (!button) return;
+
+    const card = button.closest(".card");
+    const name = card.querySelector("h3").textContent.trim();
+    const price = Number(card.dataset.price);
+    const img = card.querySelector("img").getAttribute("src");
+
+   const existingItem = cart.find(
+  item => item.productId === card.dataset.id
+);
+
+    if (existingItem) {
+      existingItem.qty++;
+    } else {
+    cart.push({
+  productId: card.dataset.id,
+  name: name,
+  price: price,
+  img: img,
+  qty: 1
+});
+    }
+
+    updateCart();
+
+    button.textContent = "Added ✓";
+    setTimeout(() => {
+      button.textContent = "Add to Cart";
+    }, 1000);
+  });
+
+  // CHANGE PRODUCT QUANTITY
+  function changeQty(index, change) {
+    cart[index].qty += change;
+
+    if (cart[index].qty <= 0) {
+      cart.splice(index, 1);
+    }
+
+    updateCart();
+  }
+
+  // REMOVE PRODUCT
+  function removeItem(index) {
+    cart.splice(index, 1);
+    updateCart();
+  }
+
+  // FRONTEND DEMO CHECKOUT
+ 
+function checkout() {
+  if (cart.length === 0) {
+    alert("Your cart is empty!");
+    return;
+  }
+
+  const checkoutForm = document.getElementById("checkout-form");
+
+  checkoutForm.style.display = "block";
+
+  checkoutForm.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+
+// PLACE ORDER IN MONGODB
+document.getElementById("checkout-form").addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  if (cart.length === 0) {
+    alert("Your cart is empty!");
+    return;
+  }
+
+  // Check Product IDs
+  if (cart.some(item => !item.productId)) {
+    alert("Product information is missing. Please refresh the page and add products again.");
+    return;
+  }
+
+  const customer = {
+    name: document.getElementById("customer-name").value.trim(),
+    email: document.getElementById("customer-email").value.trim(),
+    phone: document.getElementById("customer-phone").value.trim(),
+    whatsapp: document.getElementById("customer-whatsapp").value.trim(),
+    address: document.getElementById("customer-address").value.trim(),
+    city: document.getElementById("customer-city").value.trim(),
+    area: document.getElementById("customer-area").value.trim()
+  };
+
+  const items = cart.map(item => ({
+    productId: item.productId,
+    quantity: item.qty
+  }));
+
+  const submitButton = event.target.querySelector('button[type="submit"]');
+
+  submitButton.disabled = true;
+  submitButton.textContent = "Placing Order...";
+
+  try {
+    const response = await fetch("http://localhost:3000/api/orders", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        customer,
+        items
+      })
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(result.message || "Order could not be placed.");
+    }
+
+    alert("Your order has been placed successfully! Thank you for shopping with Bloom Perfumes.");
+
+    cart = [];
+    updateCart();
+
+    event.target.reset();
+    event.target.style.display = "none";
+
+    toggleCart();
+
+  } catch (error) {
+    alert(error.message);
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = "Place Order";
+  }
+});
+
+  // NEWSLETTER FRONTEND DEMO
+ 
+async function subscribeNewsletter(event) {
+  event.preventDefault();
+
+  const email = document.getElementById("newsletter-email").value.trim();
+  const message = document.getElementById("newsletter-msg");
+  const button = event.target.querySelector('button[type="submit"]');
+
+  if (!email) return false;
+
+  button.disabled = true;
+  button.textContent = "Subscribing...";
+
+  try {
+    const response = await fetch("http://localhost:3000/api/newsletter", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ email })
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(result.message);
+    }
+
+    message.textContent = result.message;
+    event.target.reset();
+
+  } catch (error) {
+    message.textContent = error.message || "Subscription failed. Please try again.";
+  } finally {
+    button.disabled = false;
+    button.textContent = "Subscribe";
+  }
+
+  return false;
+}
+
+  // INITIAL CART DISPLAY
+  updateCart();
+</script>
+</body>
+</html>
