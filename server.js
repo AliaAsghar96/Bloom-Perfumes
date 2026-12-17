@@ -25,8 +25,7 @@ app.use("/api/orders", orderRoutes);
 app.use("/api/newsletter", newsletterRoutes);
 
 // Serve frontend files and images
-app.use(express.static(path.join(__dirname, "Folder", "frontend")));
-
+app.use(express.static(path.join(__dirname, "public")));
 // MongoDB Connection
 const uri = process.env.MONGO_URI;
 
@@ -58,3 +57,4 @@ app.get("/", (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
+
